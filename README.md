@@ -9,6 +9,7 @@
   <a href="https://www.linkedin.com/in/skandavel-purushotham-98b93928a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:purushothamskandavel@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/kurosaki8250"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+  <img src="https://komarev.com/ghpvc/?username=kurosaki8250&style=flat-square&color=0b5394&label=profile%20views" alt="Profile views"/>
 </p>
 
 ---
@@ -17,7 +18,7 @@ I'm a final-year Computer Science student at **SRM Institute of Science and Tech
 
 - 🔭 Recently shipped **[Crucible](https://github.com/kurosaki8250/crucible)** v1.0.0 — an agent evaluation harness with YAML tasks, weighted paired comparisons, and reproducible scores.
 - 🧪 Interested in **evaluation infrastructure**, **LLM agents**, and **ML systems**.
-- 📚 Currently exploring **quantitative finance** and **probability** through small projects.
+- 📚 Currently exploring **quantitative finance**, **probability**, and market data.
 - 💬 Happy to talk about **Python, Flask, Docker, pytest, SDN, or agent evals**.
 
 ---
@@ -52,8 +53,12 @@ I'm a final-year Computer Science student at **SRM Institute of Science and Tech
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=kurosaki8250&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kurosaki8250&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kurosaki8250&theme=github" alt="GitHub stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kurosaki8250&theme=github" alt="Repos per language"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kurosaki8250&theme=github" alt="Profile summary"/>
 </p>
 
 <p align="center">
