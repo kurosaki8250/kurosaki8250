@@ -59,7 +59,8 @@ I build small, tested systems end to end — define the interface, write the tes
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=skandavel-purushotham&hide_border=true&theme=transparent" alt="GitHub streak"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=skandavel-purushotham&theme=github" alt="Most commit language"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=skandavel-purushotham&theme=github&utcOffset=5.5" alt="Productive time"/>
 </p>
 
 ---
