@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="mailto:purushothamskandavel@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=skandavel-purushotham&style=flat-square&color=0b5394&label=profile%20views" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/skandavel-purushotham-98b93928a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://komarev.com/ghpvc/?username=kurosaki8250&style=flat-square&color=0b5394&label=profile%20views" alt="Profile views"/>
 </p>
 
 ---
@@ -41,26 +42,26 @@ I build small, tested systems end to end — define the interface, write the tes
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[Crucible](https://github.com/skandavel-purushotham/crucible)** | Agent evaluation harness: YAML tasks, interchangeable backends, reproducible scores and leaderboards, with a 53-test suite. | `Python` `YAML` `SQLite` `pytest` |
-| **[ACE-Vend](https://github.com/skandavel-purushotham/ace-vend)** | Self-improving LLM agent running a simulated vending-machine business, with a two-layer hallucination guard and a reproducible 3-condition experiment. | `Python` `Flask` `pytest` |
-| **[SDN Firewall](https://github.com/skandavel-purushotham/sdn-firewall-ryu)** | OpenFlow controller enforcing rule-based blocks on ICMP, selected TCP/UDP ports, and IP addresses; verified end to end in Mininet/OVS. | `Python` `Ryu` `Mininet` `OVS` `Docker` |
+| **[Crucible](https://github.com/kurosaki8250/crucible)** | Agent evaluation harness: YAML tasks, interchangeable backends, reproducible scores and leaderboards, with a 53-test suite. | `Python` `YAML` `SQLite` `pytest` |
+| **[ACE-Vend](https://github.com/kurosaki8250/ace-vend)** | Self-improving LLM agent running a simulated vending-machine business, with a two-layer hallucination guard and a reproducible 3-condition experiment. | `Python` `Flask` `pytest` |
+| **[SDN Firewall](https://github.com/kurosaki8250/sdn-firewall-ryu)** | OpenFlow controller enforcing rule-based blocks on ICMP, selected TCP/UDP ports, and IP addresses; verified end to end in Mininet/OVS. | `Python` `Ryu` `Mininet` `OVS` `Docker` |
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=skandavel-purushotham&theme=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=skandavel-purushotham&theme=github" alt="Repos per language"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kurosaki8250&theme=github" alt="GitHub stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kurosaki8250&theme=github" alt="Repos per language"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=skandavel-purushotham&theme=github" alt="Profile summary"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kurosaki8250&theme=github" alt="Profile summary"/>
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=skandavel-purushotham&theme=github" alt="Most commit language"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=skandavel-purushotham&theme=github&utcOffset=5.5" alt="Productive time"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kurosaki8250&theme=github" alt="Most commit language"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kurosaki8250&theme=github&utcOffset=5.5" alt="Productive time"/>
 </p>
 
 ---
@@ -68,5 +69,6 @@ I build small, tested systems end to end — define the interface, write the tes
 ## 📫 Contact
 
 - **Email:** [purushothamskandavel@gmail.com](mailto:purushothamskandavel@gmail.com)
+- **LinkedIn:** [skandavel-purushotham](https://www.linkedin.com/in/skandavel-purushotham-98b93928a/)
 
 <p align="center"><i>Open to ML systems, AI engineering, and quantitative development roles.</i></p>
