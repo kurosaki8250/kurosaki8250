@@ -1,22 +1,19 @@
-<h1 align="center">Hi, I'm Skandavel 👋</h1>
+<h1 align="center">Skandavel Purushotham</h1>
 
 <p align="center">
-  <strong>B.Tech CSE '27 · Reproducible AI systems &amp; network tooling</strong><br/>
+  <strong>Reproducible AI systems &amp; network tooling</strong><br/>
   ML systems · agent evaluation · quantitative finance
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/skandavel-purushotham-98b93928a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:purushothamskandavel@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/kurosaki8250"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=kurosaki8250&style=flat-square&color=0b5394&label=profile%20views" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=skandavel-purushotham&style=flat-square&color=0b5394&label=profile%20views" alt="Profile views"/>
 </p>
 
 ---
 
-I'm a final-year Computer Science student at **SRM Institute of Science and Technology**, building small, tested systems end to end — define the interface, write the tests, ship the demo. My work so far spans **agent evaluation**, **LLM simulations**, and **SDN/OpenFlow tooling**.
+I build small, tested systems end to end — define the interface, write the tests, ship the demo. My work spans **agent evaluation**, **LLM simulations**, and **SDN/OpenFlow tooling**.
 
-- 🔭 Recently shipped **[Crucible](https://github.com/kurosaki8250/crucible)** v1.0.0 — an agent evaluation harness with YAML tasks, weighted paired comparisons, and reproducible scores.
 - 🧪 Interested in **evaluation infrastructure**, **LLM agents**, and **ML systems**.
 - 📚 Currently exploring **quantitative finance**, **probability**, and market data.
 - 💬 Happy to talk about **Python, Flask, Docker, pytest, SDN, or agent evals**.
@@ -44,33 +41,31 @@ I'm a final-year Computer Science student at **SRM Institute of Science and Tech
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[Crucible](https://github.com/kurosaki8250/crucible)** | Agent evaluation harness: YAML tasks, interchangeable backends, reproducible scores and leaderboards. Shipped v1.0.0 with a 53-test suite. | `Python` `YAML` `SQLite` `pytest` |
-| **[ACE-Vend](https://github.com/kurosaki8250/ace-vend)** | Self-improving LLM agent running a simulated vending-machine business, with a two-layer hallucination guard and a reproducible 3-condition experiment. | `Python` `Flask` `pytest` |
-| **[SDN Firewall](https://github.com/kurosaki8250/sdn-firewall-ryu)** | OpenFlow controller enforcing rule-based blocks on ICMP, selected TCP/UDP ports, and IP addresses; verified end to end in Mininet/OVS. | `Python` `Ryu` `Mininet` `OVS` `Docker` |
+| **[Crucible](https://github.com/skandavel-purushotham/crucible)** | Agent evaluation harness: YAML tasks, interchangeable backends, reproducible scores and leaderboards, with a 53-test suite. | `Python` `YAML` `SQLite` `pytest` |
+| **[ACE-Vend](https://github.com/skandavel-purushotham/ace-vend)** | Self-improving LLM agent running a simulated vending-machine business, with a two-layer hallucination guard and a reproducible 3-condition experiment. | `Python` `Flask` `pytest` |
+| **[SDN Firewall](https://github.com/skandavel-purushotham/sdn-firewall-ryu)** | OpenFlow controller enforcing rule-based blocks on ICMP, selected TCP/UDP ports, and IP addresses; verified end to end in Mininet/OVS. | `Python` `Ryu` `Mininet` `OVS` `Docker` |
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kurosaki8250&theme=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kurosaki8250&theme=github" alt="Repos per language"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=skandavel-purushotham&theme=github" alt="GitHub stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=skandavel-purushotham&theme=github" alt="Repos per language"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kurosaki8250&theme=github" alt="Profile summary"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=skandavel-purushotham&theme=github" alt="Profile summary"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=kurosaki8250&hide_border=true&theme=transparent" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com?user=skandavel-purushotham&hide_border=true&theme=transparent" alt="GitHub streak"/>
 </p>
 
 ---
 
 ## 📫 Contact
 
-- **LinkedIn:** [skandavel-purushotham](https://www.linkedin.com/in/skandavel-purushotham-98b93928a/)
 - **Email:** [purushothamskandavel@gmail.com](mailto:purushothamskandavel@gmail.com)
-- **GitHub:** [@kurosaki8250](https://github.com/kurosaki8250)
 
 <p align="center"><i>Open to ML systems, AI engineering, and quantitative development roles.</i></p>
